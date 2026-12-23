@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none">
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="#2563EB"/>
+  <path d="M10.5 27V13H14.2L21.8 22.6V13H25.5V27H21.9L14.2 17.3V27H10.5Z" fill="#FFFFFF"/>
+  <circle cx="29" cy="9" r="3" fill="#38BDF8"/>
+  <text x="44" y="26" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="20" letter-spacing="3.2" fill="#FFFFFF">NAPTALI</text>
+</svg>

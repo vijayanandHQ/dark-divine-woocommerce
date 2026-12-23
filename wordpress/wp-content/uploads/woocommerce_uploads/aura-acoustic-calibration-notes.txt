@@ -1,0 +1,4 @@
+AURA & CO. ACOUSTIC CALIBRATION SUITE
+====================================
+Reference frequencies: 60Hz, 250Hz, 1kHz, 4kHz, 12kHz.
+Recommended room RT60: 0.35s - 0.45s.

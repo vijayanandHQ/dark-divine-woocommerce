@@ -1,0 +1,9 @@
+runtime/
+.playwright-mcp/
+*.log
+wordpress/wp-config.php
+wordpress/wp-content/cache/
+wordpress/wp-content/debug.log
+node_modules/
+.DS_Store
+Thumbs.db
